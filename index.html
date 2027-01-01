@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111114"><meta name="description" content="NOVA AI — مساحة ذكية للمحادثة والإبداع والتطوير.">
+<title>NOVA AI</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">N</div><div><b>NOVA AI</b><small>YOUR CREATIVE INTELLIGENCE</small></div><button class="icon-btn close" id="closeSide" aria-label="إغلاق القائمة">×</button></div>
+  <button class="new-chat" id="newChat"><span>＋</span> محادثة جديدة</button>
+  <div class="nav-label">مساحة العمل</div>
+  <nav class="nav">
+    <button class="nav-item active" data-view="chat"><span>◉</span> المحادثة</button>
+    <button class="nav-item" data-view="self"><span>✧</span> التطوير الذاتي <i class="tag">BETA</i></button>
+    <button class="nav-item" data-view="lab"><span>▣</span> مختبر التعلّم</button>
+    <button class="nav-item" data-view="code"><span>⌘</span> استوديو البرمجة</button>
+    <button class="nav-item" data-view="creative"><span>✳</span> الاستوديو الإبداعي</button>
+    <button class="nav-item" data-view="projects"><span>▤</span> المشاريع</button>
+  </nav>
+  <div class="nav-label history-label">المحادثات الأخيرة</div><div id="history" class="history"><div class="empty-history">لا توجد محادثات بعد</div></div>
+  <div class="sidebar-bottom"><button class="nav-item" data-view="settings"><span>⚙</span> الإعدادات</button><div class="profile"><div class="avatar">N</div><div><b>NOVA Workspace</b><small>مساحة العمل المحلية</small></div><span class="status-dot"></span></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="icon-btn menu" id="openSide" aria-label="فتح القائمة">☰</button><div class="crumb" id="crumb">المحادثة</div><div class="top-actions"><span class="online"><i></i> الواجهة جاهزة</span><button class="icon-btn" id="themeBtn" title="تبديل المظهر">◐</button></div></header>
+<section class="view active" id="view-chat">
+  <div class="welcome" id="welcome"><div class="hero-emblem"><span>Ｎ</span><b>✦</b></div><div class="eyebrow">مرحبًا بك في مساحتك</div><h1>ما الذي <em>سنصنعه</em> اليوم؟</h1><p>فكّر، تعلّم، ابتكر — واجمع كل مشاريعك في مكان واحد.</p>
+  <div class="suggestions"><button class="suggestion" data-prompt="ساعدني في تخطيط لعبة ثلاثية الأبعاد"><span>🎮</span><b>صمّم لعبة</b><small>حوّل فكرتك إلى خطة</small></button><button class="suggestion" data-prompt="حلّل فكرة مشروعي واقترح تحسينات"><span>🧠</span><b>طوّر فكرة</b><small>حلّل وحسّن مشروعك</small></button><button class="suggestion" data-prompt="اكتب لي صفحة ويب عصرية"><span>⌘</span><b>اكتب كودًا</b><small>ابدأ مشروعًا جديدًا</small></button></div></div>
+  <div class="messages" id="messages"></div>
+  <div class="composer-wrap"><form class="composer" id="chatForm"><textarea id="prompt" rows="1" placeholder="اكتب رسالتك إلى NOVA..." aria-label="رسالتك"></textarea><div class="composer-tools"><label class="attach" title="إرفاق ملف">＋<input type="file" id="fileInput" hidden multiple></label><span id="fileName" class="file-name"></span><span class="hint">قد يخطئ NOVA؛ تحقّق من النتائج المهمة</span><button class="send" type="submit" aria-label="إرسال">↑</button></div></form><div class="disclaimer">NOVA AI — نموذج واجهة أولي. يلزم ربط مزوّد ذكاء اصطناعي لتفعيل الإجابات الحقيقية.</div></div>
+</section>
+<section class="view page-view" id="view-self"><div class="page-head"><div class="eyebrow">NOVA INTELLIGENCE</div><h1>التطوير <em>الذاتي</em></h1><p>راقب قدرات المشروع، خطّط للتحسينات، واختبر التغييرات بأمان.</p></div><div class="notice"><b>⚠ وضع التطوير الآمن</b><p>لا يغيّر NOVA شيفرته تلقائيًا في هذه النسخة. تُسجّل المقترحات أولًا، ثم تُراجع وتُختبر قبل اعتمادها.</p></div><div class="cards"><article class="panel"><div class="panel-icon">⌘</div><h3>مراجعة بنية المشروع</h3><p>جهّز قائمة بالملفات والوظائف التي تحتاج إلى فحص.</p><button class="primary action" data-action="audit">بدء مراجعة المشروع</button></article><article class="panel"><div class="panel-icon">✧</div><h3>اقتراح تحسين</h3><p>سجّل فكرة تطوير مع سببها وأثرها المتوقع.</p><button class="secondary action" data-action="improve">إنشاء اقتراح</button></article><article class="panel"><div class="panel-icon">↺</div><h3>سجل التغييرات</h3><p>احتفظ بسجل واضح للتحديثات والقرارات.</p><button class="secondary action" data-action="log">عرض سجل التطوير</button></article></div><div class="panel section-panel"><h3>سجل التطوير</h3><div id="devLog" class="log-empty">لم تُسجّل تغييرات بعد.</div></div></section>
+<section class="view page-view" id="view-lab"><div class="page-head"><div class="eyebrow">LEARNING LAB</div><h1>مختبر <em>التعلّم</em></h1><p>أضف فيديو أو صورة أو ملفات مشروع لتحليلها واستخراج أفكار قابلة للتطبيق.</p></div><div class="dropzone" id="dropzone"><div class="upload-symbol">⇧</div><h2>أضف موادًا للتحليل</h2><p>اسحب الملفات هنا أو اخترها من جهازك</p><label class="primary file-button">اختيار ملفات<input type="file" id="labFiles" hidden multiple accept="video/*,image/*,.zip,.js,.py,.html,.css,.txt,.pdf"></label><small>صور، فيديوهات، ZIP، وملفات كود — حسب دعم المتصفح وحجم الملف.</small></div><div id="labList" class="file-list"></div><div class="notice"><b>كيف يعمل التعلّم؟</b><p>هذه النسخة تستقبل الملفات محليًا وتعرضها للتحضير. تحليل الفيديو وفهم الألعاب وحفظ المعرفة يحتاجان لاحقًا إلى خدمة ذكاء اصطناعي وربط تخزين آمن؛ رفع ملف وحده لا يدرّب النموذج تلقائيًا.</p></div></section>
+<section class="view page-view" id="view-code"><div class="page-head"><div class="eyebrow">CODING STUDIO</div><h1>استوديو <em>البرمجة</em></h1><p>مساحة لتجهيز أفكار المشاريع ومواصفاتها قبل توليد الكود وتشغيله.</p></div><div class="panel"><h3>مخطط مشروع جديد</h3><label class="field-label">اسم المشروع<input id="projectName" placeholder="مثال: Forest Survival"></label><label class="field-label">وصف المشروع<textarea id="projectDesc" rows="4" placeholder="صف ما تريد بناءه..."></textarea></label><button class="primary" id="saveProject">حفظ في المشاريع</button></div></section>
+<section class="view page-view" id="view-creative"><div class="page-head"><div class="eyebrow">CREATIVE STUDIO</div><h1>الاستوديو <em>الإبداعي</em></h1><p>مكان موحّد لتخطيط الصور والهوية البصرية والفيديو.</p></div><div class="cards"><article class="panel"><div class="panel-icon">✳</div><h3>تصميم الصور</h3><p>اكتب وصفًا بصريًا لفكرتك واحفظه ضمن المشروع.</p></article><article class="panel"><div class="panel-icon">▶</div><h3>تخطيط الفيديو</h3><p>نظّم المشاهد واللقطات والصوت قبل الإنتاج.</p></article></div><div class="notice"><b>التوليد غير مفعّل بعد</b><p>يلزم ربط خدمة توليد صور أو فيديو لإنتاج الوسائط فعليًا.</p></div></section>
+<section class="view page-view" id="view-projects"><div class="page-head"><div class="eyebrow">WORKSPACE</div><h1>المشاريع</h1><p>المشاريع التي تحفظها في هذه الواجهة.</p></div><div id="projectList" class="project-list"><div class="log-empty">لا توجد مشاريع محفوظة.</div></div></section>
+<section class="view page-view" id="view-settings"><div class="page-head"><div class="eyebrow">PREFERENCES</div><h1>الإعدادات</h1><p>إعدادات واجهة NOVA AI.</p></div><div class="panel settings-panel"><label class="setting-row"><span><b>المظهر الداكن</b><small>استخدام خلفية داكنة للواجهة</small></span><input type="checkbox" id="darkToggle" checked></label><label class="setting-row"><span><b>حفظ المحادثات محليًا</b><small>حفظ الرسائل على هذا الجهاز فقط</small></span><input type="checkbox" id="saveToggle" checked></label><div class="setting-row"><span><b>حالة الذكاء الاصطناعي</b><small>لم يتم ربط مزوّد API بعد</small></span><span class="badge">غير متصل</span></div></div></section>
+</main></div><div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
